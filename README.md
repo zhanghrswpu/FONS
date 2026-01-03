@@ -13,7 +13,7 @@ The second stage, Noise Sparsification, systematically compresses the perturbati
 It consists of Global noise Compression,  which uses binary search to reduce overall noise magnitude, and Local Geometric Compression, which sparsifies the structure of noise across multiple geometric regions.
 This two-step compression achieves rapid convergence within a limited query budget.
 Extensive experiments demonstrate FONS's superior performance in decision-based black-box attacks, achieving high query efficiency while maintaining low perturbation.
-The source code is publicly available at: [LINK].*
+The source code is publicly available at: [LINK](https://github.com/zhanghrswpu/FONS).*
 
 <p align="center">
     <img src='./framework.png' width=900/>
